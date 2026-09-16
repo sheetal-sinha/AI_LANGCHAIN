@@ -1,6 +1,6 @@
 # ⚖️ AI Legal Assistance (`ai_legal_assistance`)
 
-> An intelligent, privacy-compliant AI platform for automated contract analysis, legal research, risk assessment, case law summarization, and document drafting.
+> An intelligent, privacy-compliant AI platform for automated contract analysis, legal research, risk assessment, case law summarization, and document drafting.useful in ai assistance.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Security: Enterprise Grade](https://img.shields.io/badge/Security-PII%20Redaction-green.svg)]()
