@@ -1,4 +1,4 @@
-# ⚖️ AI Legal Assistance (`ai_legal_assistance`)
+# ⚖️ AI Legal Assistance (`ai_legal_assistance-inlead`)
 
 > An intelligent, privacy-compliant AI platform for automated contract analysis, legal research, risk assessment, case law summarization, and document drafting.useful in ai assistance.
 
